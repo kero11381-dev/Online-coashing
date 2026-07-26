@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="ar-EG" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>كابتن كريم | مدرب لياقة بدنية أونلاين - غيّر جسمك غيّر حياتك</title>
+<meta name="description" content="تدريب أونلاين احترافي مع كابتن كريم: برنامج تدريب مخصص، نظام غذائي حسب هدفك، متابعة أسبوعية عبر واتساب، ونتائج حقيقية موثقة. اشترك الآن وابدأ تحوّلك.">
+<meta name="keywords" content="مدرب لياقة بدنية, تدريب اونلاين مصر, نظام غذائي, كوتش فتنس, انقاص وزن, بناء عضلات, اونلاين كوتشينج">
+<meta name="author" content="Captain Karim Fitness">
+<meta name="robots" content="index, follow">
+
+<!-- Open Graph / Social -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:title" content="كابتن كريم | مدرب لياقة بدنية أونلاين">
+<meta property="og:description" content="غيّر جسمك... غيّر حياتك. تدريب أونلاين احترافي بنتائج حقيقية.">
+<meta property="og:site_name" content="Captain Karim Fitness">
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22 fill=%22%23e11d2e%22>K</text></svg>">
+
+<!-- خطوط Google - كايرو للعناوين، تجوال للنصوص -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============================================= -->
+<!-- شاشة التحميل الاحترافية -->
+<!-- ============================================= -->
+<div id="loader" class="loader" aria-hidden="true">
+  <div class="loader__inner">
+    <svg class="loader__logo" viewBox="0 0 120 120" width="90" height="90">
+      <circle class="loader__ring" cx="60" cy="60" r="52" fill="none" stroke-width="3"></circle>
+      <text x="60" y="76" text-anchor="middle" class="loader__k">K</text>
+    </svg>
+    <p class="loader__brand">CAPTAIN <span>KARIM</span></p>
+    <div class="loader__bar"><span></span></div>
+  </div>
+</div>
+
+<!-- شريط تقدم التمرير -->
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+<!-- ============================================= -->
+<!-- الناف بار -->
+<!-- ============================================= -->
+<header class="navbar" id="navbar">
+  <div class="container navbar__inner">
+    <a href="#home" class="navbar__logo" aria-label="الصفحة الرئيسية">CAPTAIN <span>KARIM</span></a>
+
+    <nav class="navbar__nav" id="navMenu">
+      <a href="#home" class="nav-link active-link">الرئيسية</a>
+      <a href="#why" class="nav-link">ليه أنا</a>
+      <a href="#packages" class="nav-link">الباقات</a>
+      <a href="#results" class="nav-link">النتائج</a>
+      <a href="#testimonials" class="nav-link">آراء العملاء</a>
+      <a href="#faq" class="nav-link">الأسئلة الشائعة</a>
+      <a href="#contact" class="nav-link">تواصل معايا</a>
+    </nav>
+
+    <a href="#subscribe" class="btn btn--primary btn--sm navbar__cta">اشترك الآن</a>
+
+    <button class="navbar__burger" id="burgerBtn" aria-label="فتح القائمة" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="home">
+
+  <!-- ============================================= -->
+  <!-- الهيرو - فيديو خلفية -->
+  <!-- ============================================= -->
+  <section class="hero">
+    <!-- ضع هنا فيديو رياضي حقيقي عالي الجودة بصيغة mp4 داخل مجلد assets/video/hero.mp4 -->
+    <video class="hero__video" autoplay muted loop playsinline poster="">
+      <source src="assets/video/hero.mp4" type="video/mp4">
+    </video>
+    <!-- خلفية بديلة متحركة تظهر لو الفيديو مش متاح -->
+    <div class="hero__fallback" aria-hidden="true"></div>
+    <div class="hero__overlay"></div>
+
+    <div class="container hero__content">
+      <p class="eyebrow reveal-up">تدريب أونلاين 100% | نتائج موثّقة</p>
+      <h1 class="hero__title reveal-up">
+        <span class="line">غيّر جسمك<span class="dot">.</span></span>
+        <span class="line line--accent">غيّر حياتك<span class="dot">.</span></span>
+      </h1>
+      <p class="hero__desc reveal-up">
+        تدريب أونلاين احترافي، نظام غذائي مخصص، متابعة مستمرة، ونتائج حقيقية.
+      </p>
+
+      <div class="hero__actions reveal-up">
+        <a href="#subscribe" class="btn btn--primary btn--lg">اشترك الآن</a>
+        <a href="#results" class="btn btn--ghost btn--lg">شاهد النتائج</a>
+      </div>
+
+      <div class="hero__stats reveal-up">
+        <div class="stat">
+          <span class="stat__num" data-count="1000" data-suffix="+">0</span>
+          <span class="stat__label">متدرب</span>
+        </div>
+        <div class="stat">
+          <span class="stat__num" data-count="500" data-suffix="+">0</span>
+          <span class="stat__label">عملية تحوّل</span>
+        </div>
+        <div class="stat">
+          <span class="stat__num" data-count="5" data-suffix="">0</span>
+          <span class="stat__label">سنوات خبرة</span>
+        </div>
+        <div class="stat stat--rating">
+          <span class="stat__stars">★★★★★</span>
+          <span class="stat__label">تقييم العملاء</span>
+        </div>
+      </div>
+    </div>
+
+    <a href="#why" class="hero__scroll" aria-label="انزل للأسفل">
+      <span></span>
+    </a>
+  </section>
+
+  <!-- ============================================= -->
+  <!-- ليه تختارني -->
+  <!-- ============================================= -->
+  <section class="section why" id="why">
+    <div class="container">
+      <p class="eyebrow reveal-up">مش مجرد كوتش... شريك تحوّلك</p>
+      <h2 class="section__title reveal-up">ليه تختارني أنا بالذات؟</h2>
+
+      <div class="why__grid">
+        <article class="why-card reveal-up">
+          <div class="why-card__icon">
+            <svg viewBox="0 0 48 48"><path d="M24 4 L44 14 V26 C44 36 35 43 24 46 C13 43 4 36 4 26 V14 Z" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M16 24 L21 30 L33 17" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>برنامج تدريب مخصص</h3>
+          <p>خطة تمرين مبنية على هدفك ومستواك ومعداتك المتاحة، مش نسخة جاهزة.</p>
+        </article>
+
+        <article class="why-card reveal-up">
+          <div class="why-card__icon">
+            <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M24 14 L24 24 L31 28" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+          </div>
+          <h3>نظام غذائي حسب هدفك</h3>
+          <p>تغذية مناسبة لنمط حياتك وأكلاتك المفضلة، سواء تنشيف أو تضخيم أو لياقة عامة.</p>
+        </article>
+
+        <article class="why-card reveal-up">
+          <div class="why-card__icon">
+            <svg viewBox="0 0 48 48"><path d="M6 38 L16 24 L24 32 L42 10" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M32 10 H42 V20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>متابعة أسبوعية</h3>
+          <p>قياسات ووزن وصور تقدّم كل أسبوع، وتعديل فوري حسب استجابة جسمك.</p>
+        </article>
+
+        <article class="why-card reveal-up">
+          <div class="why-card__icon">
+            <svg viewBox="0 0 48 48"><path d="M24 4 C13 4 5 12 5 22 C5 27 7 31 10 34 L8 44 L18 39 C20 39.6 22 40 24 40 C35 40 43 32 43 22 C43 12 35 4 24 4 Z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>متابعة عبر واتساب</h3>
+          <p>خط تواصل مباشر معايا يوميًا، تسأل وتستفسر وترسل تقاريرك بسهولة.</p>
+        </article>
+
+        <article class="why-card reveal-up">
+          <div class="why-card__icon">
+            <svg viewBox="0 0 48 48"><path d="M24 6 A18 18 0 1 1 6 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><path d="M6 24 L6 14 M6 24 L16 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>تعديل الخطة باستمرار</h3>
+          <p>خطتك مش ثابتة، بتتطور معاك أول بأول حسب النتائج والتقدم الفعلي.</p>
+        </article>
+
+        <article class="why-card reveal-up">
+          <div class="why-card__icon">
+            <svg viewBox="0 0 48 48"><path d="M24 4 L28 18 L42 18 L31 27 L35 41 L24 32 L13 41 L17 27 L6 18 L20 18 Z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>دعم وتحفيز</h3>
+          <p>مش هتحس إنك لوحدك، دعم نفسي وتحفيز مستمر لحد ما توصل لهدفك.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================= -->
+  <!-- الباقات -->
+  <!-- ============================================= -->
+  <section class="section packages" id="packages">
+    <div class="container">
+      <p class="eyebrow reveal-up">اختار اللي يناسب هدفك</p>
+      <h2 class="section__title reveal-up">باقات الاشتراك</h2>
+
+      <div class="packages__grid">
+
+        <!-- Basic -->
+        <article class="pkg-card reveal-up" data-package="Basic">
+          <div class="pkg-card__head">
+            <h3>Basic</h3>
+            <p class="pkg-card__tag">لبداية جادة</p>
+          </div>
+          <div class="pkg-card__price">
+            <span class="pkg-card__amount">600</span>
+            <span class="pkg-card__currency">جنيه</span>
+          </div>
+          <p class="pkg-card__duration">لمدة شهر</p>
+          <ul class="pkg-card__features">
+            <li>برنامج تدريب</li>
+            <li>نظام غذائي</li>
+            <li>متابعة أسبوعية</li>
+            <li>دعم واتساب</li>
+          </ul>
+          <button class="btn btn--outline pkg-card__btn" data-select-package="Basic|600">اشترك الآن</button>
+        </article>
+
+        <!-- Pro -->
+        <article class="pkg-card pkg-card--featured reveal-up" data-package="Pro">
+          <span class="pkg-card__badge">الأكثر اختيارًا</span>
+          <div class="pkg-card__head">
+            <h3>Pro</h3>
+            <p class="pkg-card__tag">لأفضل النتائج</p>
+          </div>
+          <div class="pkg-card__price">
+            <span class="pkg-card__amount">1200</span>
+            <span class="pkg-card__currency">جنيه</span>
+          </div>
+          <p class="pkg-card__duration">لمدة 3 شهور</p>
+          <ul class="pkg-card__features">
+            <li>كل مميزات Basic</li>
+            <li>تعديل مستمر للخطة</li>
+            <li>أولوية في الرد</li>
+            <li>اجتماع Zoom شهري</li>
+          </ul>
+          <button class="btn btn--primary pkg-card__btn" data-select-package="Pro|1200">اشترك الآن</button>
+        </article>
+
+        <!-- Premium -->
+        <article class="pkg-card pkg-card--gold reveal-up" data-package="Premium">
+          <span class="pkg-card__badge pkg-card__badge--gold">تجربة كاملة</span>
+          <div class="pkg-card__head">
+            <h3>Premium</h3>
+            <p class="pkg-card__tag">أفضل تجربة Coaching</p>
+          </div>
+          <div class="pkg-card__price">
+            <span class="pkg-card__amount">1500</span>
+            <span class="pkg-card__currency">جنيه</span>
+          </div>
+          <p class="pkg-card__duration">لمدة 6 شهور</p>
+          <ul class="pkg-card__features">
+            <li>كل مميزات Pro</li>
+            <li>متابعة يومية</li>
+            <li>اجتماعات Zoom</li>
+            <li>تعديل النظام الغذائي باستمرار</li>
+            <li>استشارة خاصة</li>
+          </ul>
+          <button class="btn btn--gold pkg-card__btn" data-select-package="Premium|1500">اشترك الآن</button>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================= -->
+  <!-- نتائج العملاء - Before/After -->
+  <!-- ============================================= -->
+  <section class="section results" id="results">
+    <div class="container">
+      <p class="eyebrow reveal-up">أرقام حقيقية.. ناس حقيقية</p>
+      <h2 class="section__title reveal-up">نتائج العملاء</h2>
+      <p class="section__sub reveal-up">اسحب المؤشر لتشوف الفرق بنفسك</p>
+
+      <!-- سلايدر مقارنة قبل/بعد تفاعلي (العنصر المميز بالتصميم) -->
+      <div class="compare reveal-up" id="compareSlider">
+        <div class="compare__before">
+          <!-- ضع هنا صورة "قبل" حقيقية: assets/img/before-1.jpg -->
+          <div class="compare__placeholder compare__placeholder--before">
+            <span>صورة قبل</span>
+          </div>
+          <span class="compare__tag compare__tag--before">قبل</span>
+        </div>
+        <div class="compare__after" id="compareAfter">
+          <!-- ضع هنا صورة "بعد" حقيقية: assets/img/after-1.jpg -->
+          <div class="compare__placeholder compare__placeholder--after">
+            <span>صورة بعد</span>
+          </div>
+          <span class="compare__tag compare__tag--after">بعد</span>
+        </div>
+        <div class="compare__handle" id="compareHandle">
+          <span class="compare__handle-arrows">◂ ▸</span>
+        </div>
+      </div>
+
+      <!-- جاليري تحولات إضافية -->
+      <div class="gallery">
+        <div class="gallery__item reveal-up">
+          <div class="gallery__placeholder"><span>تحوّل 1 · 12 أسبوع</span></div>
+        </div>
+        <div class="gallery__item reveal-up">
+          <div class="gallery__placeholder"><span>تحوّل 2 · 16 أسبوع</span></div>
+        </div>
+        <div class="gallery__item reveal-up">
+          <div class="gallery__placeholder"><span>تحوّل 3 · 8 أسابيع</span></div>
+        </div>
+        <div class="gallery__item reveal-up">
+          <div class="gallery__placeholder"><span>تحوّل 4 · 20 أسبوع</span></div>
+        </div>
+      </div>
+      <!-- ضع صور التحولات الحقيقية داخل assets/img/gallery-1.jpg ... gallery-4.jpg -->
+    </div>
+  </section>
+
+  <!-- ============================================= -->
+  <!-- آراء العملاء -->
+  <!-- ============================================= -->
+  <section class="section testimonials" id="testimonials">
+    <div class="container">
+      <p class="eyebrow reveal-up">إيه رأي المتدربين</p>
+      <h2 class="section__title reveal-up">آراء العملاء</h2>
+
+      <div class="t-slider reveal-up" id="testimonialSlider">
+        <div class="t-slider__track" id="testimonialTrack">
+
+          <article class="t-card">
+            <div class="t-card__avatar">أ.م</div>
+            <div class="t-card__stars">★★★★★</div>
+            <p class="t-card__text">"خسّرت 14 كيلو في 4 شهور من غير ما أحرم نفسي من أكلي المفضل. المتابعة اليومية كانت الفرق الحقيقي."</p>
+            <p class="t-card__name">أحمد مصطفى</p>
+            <p class="t-card__role">باقة Premium</p>
+          </article>
+
+          <article class="t-card">
+            <div class="t-card__avatar">س.ع</div>
+            <div class="t-card__stars">★★★★★</div>
+            <p class="t-card__text">"أول مرة ألتزم ببرنامج تدريب كامل بسبب المتابعة المستمرة على واتساب. النتيجة ظهرت من الشهر الأول."</p>
+            <p class="t-card__name">سارة العزب</p>
+            <p class="t-card__role">باقة Pro</p>
+          </article>
+
+          <article class="t-card">
+            <div class="t-card__avatar">م.ح</div>
+            <div class="t-card__stars">★★★★★</div>
+            <p class="t-card__text">"البرنامج الغذائي كان سهل التطبيق جدًا مع شغلي. زودت كتلة عضلية واضحة في 3 شهور بس."</p>
+            <p class="t-card__name">محمود حسين</p>
+            <p class="t-card__role">باقة Pro</p>
+          </article>
+
+          <article class="t-card">
+            <div class="t-card__avatar">ي.ط</div>
+            <div class="t-card__stars">★★★★★</div>
+            <p class="t-card__text">"الاجتماعات الشهرية عبر Zoom خلتني حاسس إن فيه حد فعلاً بيتابعني، مش مجرد خطة على ورق."</p>
+            <p class="t-card__name">ياسمين طارق</p>
+            <p class="t-card__role">باقة Premium</p>
+          </article>
+
+        </div>
+
+        <div class="t-slider__dots" id="testimonialDots"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================= -->
+  <!-- الأسئلة الشائعة -->
+  <!-- ============================================= -->
+  <section class="section faq" id="faq">
+    <div class="container container--narrow">
+      <p class="eyebrow reveal-up">لسه محتار؟</p>
+      <h2 class="section__title reveal-up">الأسئلة الشائعة</h2>
+
+      <div class="accordion reveal-up" id="accordion">
+        <div class="accordion__item">
+          <button class="accordion__head" aria-expanded="false">
+            <span>هل التدريب مناسب للمبتدئين؟</span>
+            <span class="accordion__icon">+</span>
+          </button>
+          <div class="accordion__body">
+            <p>أكيد. البرنامج بيتصمم حسب مستواك من الصفر، سواء أول مرة تتمرن أو عندك خبرة سابقة.</p>
+          </div>
+        </div>
+
+        <div class="accordion__item">
+          <button class="accordion__head" aria-expanded="false">
+            <span>هل محتاج اشتراك في الجيم؟</span>
+            <span class="accordion__icon">+</span>
+          </button>
+          <div class="accordion__body">
+            <p>لأ، ممكن تتمرن في الجيم أو في البيت. البرنامج بيتصمم حسب الأدوات المتاحة عندك.</p>
+          </div>
+        </div>
+
+        <div class="accordion__item">
+          <button class="accordion__head" aria-expanded="false">
+            <span>إزاي هتوصلي النظام الغذائي؟</span>
+            <span class="accordion__icon">+</span>
+          </button>
+          <div class="accordion__body">
+            <p>هتستلم النظام الغذائي كامل عبر واتساب أو إيميل، مع بدائل أكل تناسب ذوقك وميزانيتك.</p>
+          </div>
+        </div>
+
+        <div class="accordion__item">
+          <button class="accordion__head" aria-expanded="false">
+            <span>هل ممكن أغيّر الباقة بعد الاشتراك؟</span>
+            <span class="accordion__icon">+</span>
+          </button>
+          <div class="accordion__body">
+            <p>أيوه، تقدر تترقّى لباقة أعلى في أي وقت وهنكمّلك الفرق في السعر بسهولة.</p>
+          </div>
+        </div>
+
+        <div class="accordion__item">
+          <button class="accordion__head" aria-expanded="false">
+            <span>هل فيه ضمان استرجاع الفلوس؟</span>
+            <span class="accordion__icon">+</span>
+          </button>
+          <div class="accordion__body">
+            <p>لو حسيت إن البرنامج مش مناسب في أول أسبوع، تواصل معايا وهنشوف الحل الأنسب ليك.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================= -->
+  <!-- فورم الاشتراك -->
+  <!-- ============================================= -->
+  <section class="section subscribe" id="subscribe">
+    <div class="container container--narrow">
+      <p class="eyebrow reveal-up">خطوة واحدة وتبدأ رحلتك</p>
+      <h2 class="section__title reveal-up">سجّل بياناتك دلوقتي</h2>
+      <p class="section__sub reveal-up">هنتواصل معاك خلال ساعات لتأكيد اشتراكك وتحديد خطتك</p>
+
+      <form class="sub-form reveal-up" id="subscribeForm" novalidate>
+        <div class="sub-form__row">
+          <div class="field">
+            <label for="fullName">الاسم بالكامل</label>
+            <input type="text" id="fullName" name="fullName" placeholder="اكتب اسمك" required>
+            <span class="field__error"></span>
+          </div>
+          <div class="field">
+            <label for="age">السن</label>
+            <input type="number" id="age" name="age" min="10" max="90" placeholder="مثال: 25" required>
+            <span class="field__error"></span>
+          </div>
+        </div>
+
+        <div class="sub-form__row">
+          <div class="field">
+            <label for="height">الطول (سم)</label>
+            <input type="number" id="height" name="height" min="100" max="250" placeholder="مثال: 175" required>
+            <span class="field__error"></span>
+          </div>
+          <div class="field">
+            <label for="weight">الوزن (كجم)</label>
+            <input type="number" id="weight" name="weight" min="30" max="300" placeholder="مثال: 80" required>
+            <span class="field__error"></span>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="goal">الهدف من التدريب</label>
+          <select id="goal" name="goal" required>
+            <option value="" disabled selected>اختار هدفك</option>
+            <option value="loss">خسارة وزن</option>
+            <option value="gain">زيادة كتلة عضلية</option>
+            <option value="fitness">لياقة بدنية عامة</option>
+            <option value="strength">زيادة قوة</option>
+          </select>
+          <span class="field__error"></span>
+        </div>
+
+        <div class="sub-form__row">
+          <div class="field">
+            <label for="whatsapp">رقم الواتساب</label>
+            <input type="tel" id="whatsapp" name="whatsapp" placeholder="01xxxxxxxxx" required>
+            <span class="field__error"></span>
+          </div>
+          <div class="field">
+            <label for="email">البريد الإلكتروني</label>
+            <input type="email" id="email" name="email" placeholder="example@email.com" required>
+            <span class="field__error"></span>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="packageSelect">اختار الباقة</label>
+          <select id="packageSelect" name="packageSelect" required>
+            <option value="" disabled>اختار الباقة</option>
+            <option value="Basic|600">Basic - 600 جنيه / شهر</option>
+            <option value="Pro|1200">Pro - 1200 جنيه / 3 شهور</option>
+            <option value="Premium|1500">Premium - 1500 جنيه / 6 شهور</option>
+          </select>
+          <span class="field__error"></span>
+        </div>
+
+        <button type="submit" class="btn btn--primary btn--lg sub-form__submit">الانتقال للدفع</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============================================= -->
+  <!-- صفحة الدفع (Checkout) -->
+  <!-- ============================================= -->
+  <section class="section checkout" id="checkout">
+    <div class="container container--narrow">
+      <button class="checkout__back" id="checkoutBack">← رجوع لتعديل البيانات</button>
+
+      <div class="checkout__box reveal-up">
+        <div class="checkout__header">
+          <h2>إتمام عملية الدفع</h2>
+          <span class="badge-secure">
+            <svg viewBox="0 0 24 24" width="16" height="16"><path d="M12 2 L20 6 V11 C20 16.5 16.5 20.5 12 22 C7.5 20.5 4 16.5 4 11 V6 Z" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8.5 12 L11 14.5 L15.5 9.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            دفع آمن 100%
+          </span>
+        </div>
+
+        <div class="checkout__summary" id="checkoutSummary">
+          <div class="checkout__summary-row">
+            <span>الباقة المختارة</span>
+            <strong id="summaryPackage">—</strong>
+          </div>
+          <div class="checkout__summary-row">
+            <span>المبلغ المطلوب</span>
+            <strong id="summaryAmount">— جنيه</strong>
+          </div>
+        </div>
+
+        <p class="checkout__label">اختار وسيلة الدفع</p>
+        <div class="pay-methods">
+          <label class="pay-method"><input type="radio" name="payMethod" value="Visa"><span>Visa</span></label>
+          <label class="pay-method"><input type="radio" name="payMethod" value="Mastercard"><span>Mastercard</span></label>
+          <label class="pay-method"><input type="radio" name="payMethod" value="Meeza"><span>ميزة</span></label>
+          <label class="pay-method"><input type="radio" name="payMethod" value="InstaPay"><span>InstaPay</span></label>
+          <label class="pay-method"><input type="radio" name="payMethod" value="Vodafone Cash"><span>فودافون كاش</span></label>
+          <label class="pay-method"><input type="radio" name="payMethod" value="Orange Cash"><span>أورانج كاش</span></label>
+          <label class="pay-method"><input type="radio" name="payMethod" value="Etisalat Cash"><span>اتصالات كاش</span></label>
+          <label class="pay-method"><input type="radio" name="payMethod" value="WE Pay"><span>WE Pay</span></label>
+          <label class="pay-method"><input type="radio" name="payMethod" value="Fawry"><span>فوري</span></label>
+        </div>
+        <span class="field__error" id="payMethodError"></span>
+
+        <button class="btn btn--primary btn--lg checkout__pay-btn" id="payNowBtn">تأكيد الدفع</button>
+        <p class="checkout__note">هذا نموذج عرض توضيحي — لا تتم أي عملية دفع حقيقية.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- صفحة نجاح الدفع -->
+  <section class="section payment-result" id="paymentSuccess">
+    <div class="container container--narrow payment-result__box">
+      <div class="payment-result__icon payment-result__icon--success">
+        <svg viewBox="0 0 52 52" width="70" height="70"><circle cx="26" cy="26" r="24" fill="none" stroke="currentColor" stroke-width="3"/><path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" d="M14 27 L22 35 L38 18"/></svg>
+      </div>
+      <h2>تم الدفع بنجاح!</h2>
+      <p>مبروك، اشتراكك اتفعّل. هتستلم رسالة على واتساب خلال ساعات لبدء رحلتك معايا.</p>
+      <a href="#home" class="btn btn--primary" id="successHome">العودة للصفحة الرئيسية</a>
+    </div>
+  </section>
+
+  <!-- صفحة فشل الدفع -->
+  <section class="section payment-result" id="paymentFailed">
+    <div class="container container--narrow payment-result__box">
+      <div class="payment-result__icon payment-result__icon--fail">
+        <svg viewBox="0 0 52 52" width="70" height="70"><circle cx="26" cy="26" r="24" fill="none" stroke="currentColor" stroke-width="3"/><path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" d="M18 18 L34 34 M34 18 L18 34"/></svg>
+      </div>
+      <h2>فشلت عملية الدفع</h2>
+      <p>حصل خطأ أثناء تنفيذ الدفع. تأكد من بيانات وسيلة الدفع وحاول تاني.</p>
+      <button class="btn btn--primary" id="retryPayment">إعادة المحاولة</button>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============================================= -->
+<!-- التواصل -->
+<!-- ============================================= -->
+<section class="section contact" id="contact">
+  <div class="container">
+    <p class="eyebrow reveal-up">تواصل معايا</p>
+    <h2 class="section__title reveal-up">لو عندك أي سؤال، أنا هنا</h2>
+
+    <div class="contact__grid reveal-up">
+      <a href="https://wa.me/201000000000" target="_blank" rel="noopener" class="contact__item">
+        <span class="contact__icon">
+          <svg viewBox="0 0 24 24" width="24" height="24"><path fill="currentColor" d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.6 1.4 5.1L2 22l5.1-1.3C8.5 21.5 10.2 22 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2zm5 14.3c-.2.6-1.2 1.1-1.7 1.2-.4.1-1 .1-1.6-.1-.4-.1-.9-.3-1.5-.6-2.6-1.1-4.3-3.7-4.4-3.9-.1-.2-1-1.3-1-2.5s.6-1.8.9-2c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.2.3-.3.5-.2.2-.3.3-.5.5-.2.2-.3.4-.1.7.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.7-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.7-.1.3.1 1.6.8 1.9.9.3.1.5.2.6.3.1.2.1.9-.1 1.4z"/></svg>
+        </span>
+        <span>واتساب</span>
+      </a>
+      <a href="https://instagram.com/" target="_blank" rel="noopener" class="contact__item">
+        <span class="contact__icon">
+          <svg viewBox="0 0 24 24" width="24" height="24"><path fill="currentColor" d="M12 2.2c2.7 0 3 0 4 .1 1 0 1.7.2 2.1.4.5.2.9.5 1.3.9.4.4.6.7.9 1.3.2.4.4 1.1.4 2.1.1 1 .1 1.3.1 4s0 3-.1 4c0 1-.2 1.7-.4 2.1-.2.5-.5.9-.9 1.3-.4.4-.7.6-1.3.9-.4.2-1.1.4-2.1.4-1 .1-1.3.1-4 .1s-3 0-4-.1c-1 0-1.7-.2-2.1-.4-.5-.2-.9-.5-1.3-.9-.4-.4-.6-.7-.9-1.3-.2-.4-.4-1.1-.4-2.1-.1-1-.1-1.3-.1-4s0-3 .1-4c0-1 .2-1.7.4-2.1.2-.5.5-.9.9-1.3.4-.4.7-.6 1.3-.9.4-.2 1.1-.4 2.1-.4 1-.1 1.3-.1 4-.1zM12 0C9.3 0 8.9 0 7.9.1c-1 .1-1.8.2-2.4.5-.6.3-1.2.6-1.7 1.1-.5.5-.9 1-1.1 1.7C2.3 4 2.2 4.8 2.1 5.9 2 6.9 2 7.3 2 10s0 3.1.1 4.1c.1 1 .2 1.8.5 2.4.3.6.6 1.2 1.1 1.7.5.5 1 .9 1.7 1.1.6.3 1.4.4 2.4.5 1 .1 1.4.1 4.1.1s3.1 0 4.1-.1c1-.1 1.8-.2 2.4-.5.6-.3 1.2-.6 1.7-1.1.5-.5.9-1 1.1-1.7.3-.6.4-1.4.5-2.4.1-1 .1-1.4.1-4.1s0-3.1-.1-4.1c-.1-1-.2-1.8-.5-2.4-.3-.6-.6-1.2-1.1-1.7-.5-.5-1-.9-1.7-1.1-.6-.3-1.4-.4-2.4-.5C15.1 0 14.7 0 12 0z"/><path fill="currentColor" d="M12 5.8a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zm0 10.2a4 4 0 1 1 0-8 4 4 0 0 1 0 8zM18.4 5.6a1.4 1.4 0 1 1-2.8 0 1.4 1.4 0 0 1 2.8 0z"/></svg>
+        </span>
+        <span>إنستجرام</span>
+      </a>
+      <a href="https://facebook.com/" target="_blank" rel="noopener" class="contact__item">
+        <span class="contact__icon">
+          <svg viewBox="0 0 24 24" width="24" height="24"><path fill="currentColor" d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.4v7A10 10 0 0 0 22 12z"/></svg>
+        </span>
+        <span>فيسبوك</span>
+      </a>
+      <a href="https://tiktok.com/" target="_blank" rel="noopener" class="contact__item">
+        <span class="contact__icon">
+          <svg viewBox="0 0 24 24" width="24" height="24"><path fill="currentColor" d="M16.5 2h-3.2v13.9c0 1.4-1.1 2.6-2.6 2.6a2.6 2.6 0 0 1-2.6-2.6 2.6 2.6 0 0 1 2.6-2.6c.3 0 .5 0 .8.1V10.2a5.8 5.8 0 0 0-.8-.1A5.8 5.8 0 0 0 5 15.9a5.8 5.8 0 0 0 5.8 5.8 5.8 5.8 0 0 0 5.8-5.8V8.6a8 8 0 0 0 4.4 1.3V6.7a4.8 4.8 0 0 1-4.5-4.7z"/></svg>
+        </span>
+        <span>تيك توك</span>
+      </a>
+      <a href="mailto:info@captainkarim.com" class="contact__item">
+        <span class="contact__icon">
+          <svg viewBox="0 0 24 24" width="24" height="24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M3 6h18v12H3z"/><path fill="none" stroke="currentColor" stroke-width="1.8" d="M3 6l9 7 9-7"/></svg>
+        </span>
+        <span>البريد الإلكتروني</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================= -->
+<!-- الفوتر -->
+<!-- ============================================= -->
+<footer class="footer">
+  <div class="container footer__inner">
+    <div class="footer__brand">
+      <p class="footer__logo">CAPTAIN <span>KARIM</span></p>
+      <p>مدرب لياقة بدنية أونلاين — بحوّل الأهداف لنتائج حقيقية من غير ما تشيل هم التخطيط.</p>
+      <div class="footer__socials">
+        <a href="https://wa.me/201000000000" target="_blank" rel="noopener" aria-label="واتساب">W</a>
+        <a href="https://instagram.com/" target="_blank" rel="noopener" aria-label="إنستجرام">I</a>
+        <a href="https://facebook.com/" target="_blank" rel="noopener" aria-label="فيسبوك">F</a>
+        <a href="https://tiktok.com/" target="_blank" rel="noopener" aria-label="تيك توك">T</a>
+      </div>
+    </div>
+
+    <div class="footer__col">
+      <h4>روابط سريعة</h4>
+      <a href="#why">ليه أنا</a>
+      <a href="#packages">الباقات</a>
+      <a href="#results">النتائج</a>
+      <a href="#faq">الأسئلة الشائعة</a>
+    </div>
+
+    <div class="footer__col">
+      <h4>قانوني</h4>
+      <a href="#" id="privacyLink">سياسة الخصوصية</a>
+      <a href="#" id="termsLink">الشروط والأحكام</a>
+    </div>
+  </div>
+
+  <div class="footer__bottom">
+    <p>© <span id="year"></span> Captain Karim Fitness. جميع الحقوق محفوظة.</p>
+  </div>
+</footer>
+
+<!-- ============================================= -->
+<!-- عناصر عائمة -->
+<!-- ============================================= -->
+<a href="https://wa.me/201000000000" target="_blank" rel="noopener" class="float-whatsapp" aria-label="تواصل عبر واتساب">
+  <svg viewBox="0 0 24 24" width="28" height="28"><path fill="currentColor" d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.6 1.4 5.1L2 22l5.1-1.3C8.5 21.5 10.2 22 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2zm5 14.3c-.2.6-1.2 1.1-1.7 1.2-.4.1-1 .1-1.6-.1-.4-.1-.9-.3-1.5-.6-2.6-1.1-4.3-3.7-4.4-3.9-.1-.2-1-1.3-1-2.5s.6-1.8.9-2c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.2.3-.3.5-.2.2-.3.3-.5.5-.2.2-.3.4-.1.7.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.7-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.7-.1.3.1 1.6.8 1.9.9.3.1.5.2.6.3.1.2.1.9-.1 1.4z"/></svg>
+</a>
+
+<button class="back-to-top" id="backToTop" aria-label="ارجع لأعلى">
+  <svg viewBox="0 0 24 24" width="20" height="20"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M6 15 L12 9 L18 15"/></svg>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
